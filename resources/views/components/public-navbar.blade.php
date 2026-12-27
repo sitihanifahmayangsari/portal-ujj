@@ -36,6 +36,10 @@
         </nav>
 
         <div class="flex items-center gap-gutter-sm shrink-0">
+            <a href="{{ auth()->check() ? route('admin.dashboard') : route('admin.login') }}" class="hidden lg:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-10 rounded bg-accent text-on-accent font-body text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+                <span>Portal Admin</span>
+            </a>
             <button type="button"
                     @click="open = !open"
                     :aria-expanded="open.toString()"
@@ -66,7 +70,8 @@
                    'bg-light-primary-container text-accent' => $active,
                    'text-light-on-primary' => ! $active,
                ])
-               @if ($active) aria-current="page" @endif>{{ $item['label'] }}</a>
+                @if ($active) aria-current="page" @endif>{{ $item['label'] }}</a>
         @endforeach
+        <a href="{{ auth()->check() ? route('admin.dashboard') : route('admin.login') }}" class="px-gutter-sm py-gutter-sm rounded bg-accent text-on-accent font-body text-label-lg">Portal Admin</a>
     </nav>
 </header>
