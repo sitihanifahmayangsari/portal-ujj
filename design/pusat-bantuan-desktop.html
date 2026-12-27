@@ -1,0 +1,515 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pusat Bantuan — Universitas Nusantara Jarak Jauh</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6376d25a0bbb8578===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F5B700',
+        'on-accent': '#001C40',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F2DC',
+        'on-success-container': '#0B461B',
+        'warning': '#795900',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEFD5',
+        'on-warning-container': '#402D00',
+        'light-primary': '#001C40',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#13315C',
+        'light-on-primary-container': '#D7E3FF',
+        'light-secondary': '#795900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF14',
+        'light-on-secondary-container': '#261A00',
+        'light-tertiary': '#2C4773',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D7E3FF',
+        'light-on-tertiary-container': '#001B3E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1F',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DAD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EEEDF1',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1F',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474F',
+        'light-outline': '#747780',
+        'light-outline-variant': '#C4C6D0',
+        'light-inverse-surface': '#2F3034',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#ADC7FB',
+        'dark-primary': '#ADC7FB',
+        'dark-on-primary': '#12305B',
+        'dark-primary-container': '#13315C',
+        'dark-on-primary-container': '#D7E3FF',
+        'dark-secondary': '#FFD889',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#F5B700',
+        'dark-on-secondary-container': '#261A00',
+        'dark-tertiary': '#92ACDE',
+        'dark-on-tertiary': '#001B3E',
+        'dark-tertiary-container': '#2C4773',
+        'dark-on-tertiary-container': '#D7E3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1F',
+        'dark-surface-container': '#1E1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#44474F',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E909A',
+        'dark-outline-variant': '#44474F',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3034',
+        'dark-inverse-primary': '#445F8C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Navbar -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-accent text-on-accent">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">school</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-primary leading-tight">UNJJ</span>
+            <span class="font-body text-label-sm text-light-on-primary-container">Universitas Nusantara Jarak Jauh</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-md">
+          <a href="#beranda" class="font-body text-label-md text-light-on-primary hover:text-accent transition-colors duration-state-change">Beranda</a>
+          <a href="#visi-misi" class="font-body text-label-md text-light-on-primary hover:text-accent transition-colors duration-state-change">Visi-Misi</a>
+          <a href="#berita" class="font-body text-label-md text-light-on-primary hover:text-accent transition-colors duration-state-change">Berita</a>
+          <a href="#pengumuman" class="font-body text-label-md text-light-on-primary hover:text-accent transition-colors duration-state-change">Pengumuman</a>
+          <a href="#program-studi" class="font-body text-label-md text-light-on-primary hover:text-accent transition-colors duration-state-change">Program Studi</a>
+          <a href="#fasilitas" class="font-body text-label-md text-light-on-primary hover:text-accent transition-colors duration-state-change">Fasilitas</a>
+          <a href="#" class="font-body text-label-md text-accent border-b-2 border-accent py-1">Pusat Bantuan</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#login-admin" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-10 rounded bg-accent text-on-accent font-body text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg">Portal Admin</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Header Pencarian -->
+      <section class="bg-light-primary text-light-on-primary py-section-sm">
+        <div class="max-w-4xl mx-auto px-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-accent font-body text-label-md">
+            Layanan Informasi Mahasiswa
+          </span>
+          <h1 class="font-display text-display-lg text-light-on-primary text-balance">Pusat Bantuan &amp; FAQ</h1>
+          <p class="font-body text-body-lg text-light-on-primary-container max-w-prose">
+            Temukan jawaban cepat seputar pendaftaran, perkuliahan daring, pembayaran biaya kuliah, hingga pelaksanaan ujian akhir.
+          </p>
+
+          <!-- Search Input -->
+          <div class="w-full max-w-2xl pt-gutter-sm">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="search" class="relative flex items-center text-light-on-surface">
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-4 text-light-on-surface-variant text-headline-sm pointer-events-none">search</span>
+              <input id="faq-search" type="search" placeholder="Cari pertanyaan, misalnya: kartu ujian atau Virtual Account..." class="w-full min-h-[52px] pl-12 pr-gutter-lg py-gutter-sm rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:border-accent focus:ring-2 focus:ring-accent focus:outline-none">
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter Kategori + Accordion FAQ + Paginasi -->
+      <section class="py-section-lg bg-light-surface">
+        <div class="max-w-4xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <!-- Filter Kategori -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Filter kategori FAQ">
+              <button type="button" data-cat="Semua" class="cat-btn px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change">Semua</button>
+              <button type="button" data-cat="Pendaftaran" class="cat-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-tertiary-container font-body text-label-lg transition-colors duration-state-change">Pendaftaran</button>
+              <button type="button" data-cat="Perkuliahan Daring" class="cat-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-tertiary-container font-body text-label-lg transition-colors duration-state-change">Perkuliahan Daring</button>
+              <button type="button" data-cat="Pembayaran" class="cat-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-tertiary-container font-body text-label-lg transition-colors duration-state-change">Pembayaran</button>
+              <button type="button" data-cat="Ujian" class="cat-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-tertiary-container font-body text-label-lg transition-colors duration-state-change">Ujian</button>
+            </div>
+            <p id="faq-count" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Menampilkan 5 dari 8 pertanyaan</p>
+          </div>
+
+          <!-- Daftar FAQ Accordion -->
+          <div id="faq-list" data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+            <details data-category="Pendaftaran" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden" open>
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-body text-label-sm shrink-0">Pendaftaran</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bagaimana alur pendaftaran mahasiswa baru jalur reguler?</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-headline-sm transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Calon mahasiswa cukup membuat akun di portal Admisi UNJJ, mengunggah salinan ijazah SMA/sederajat dan KTP, memilih program studi yang diminati, lalu menyelesaikan pembayaran registrasi awal melalui Virtual Account.
+                </p>
+              </div>
+            </details>
+
+            <details data-category="Perkuliahan Daring" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-body text-label-sm shrink-0">Perkuliahan Daring</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apakah perkuliahan daring wajib mengikuti jam tatap muka?</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-headline-sm transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Tidak. Modul bacaan dan video materi dapat diakses 24 jam melalui LMS Nusantara. Sesi diskusi tatap muka virtual diadakan di akhir pekan dan selalu direkam agar mahasiswa yang bekerja tetap dapat menyimak.
+                </p>
+              </div>
+            </details>
+
+            <details data-category="Pembayaran" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm shrink-0">Pembayaran</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Metode pembayaran apa saja yang didukung untuk UKT semester?</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-headline-sm transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Pembayaran dapat dilakukan melalui Virtual Account bank nasional (Mandiri, BRI, BNI, BCA), QRIS resmi kampus, serta gerai ritel mitra. Status pembayaran terverifikasi otomatis dalam 5 menit.
+                </p>
+              </div>
+            </details>
+
+            <details data-category="Ujian" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-body text-label-sm shrink-0">Ujian</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bagaimana cara mengunduh Kartu Tanda Peserta Ujian (KTPU)?</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-headline-sm transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Masuk ke Portal Mahasiswa menggunakan NIM, buka menu Jadwal &amp; Ujian, lalu klik tombol Unduh KTPU dalam format PDF paling lambat 7 hari sebelum ujian dimulai.
+                </p>
+              </div>
+            </details>
+
+            <details data-category="Pendaftaran" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-body text-label-sm shrink-0">Pendaftaran</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apakah mahasiswa pindahan atau alih kredit dapat mendaftar?</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-headline-sm transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Ya, UNJJ menerima mahasiswa alih kredit dari perguruan tinggi terakreditasi. Unggah transkrip nilai resmi saat pendaftaran untuk proses penyetaraan SKS oleh tim akademik.
+                </p>
+              </div>
+            </details>
+
+            <details data-category="Perkuliahan Daring" class="faq-item hidden group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-body text-label-sm shrink-0">Perkuliahan Daring</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apa yang harus dilakukan jika lupa kata sandi akun LMS?</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-headline-sm transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Klik tautan Lupa Kata Sandi pada halaman masuk LMS, masukkan alamat surel mahasiswa, dan ikuti tautan pemulihan yang dikirim secara otomatis.
+                </p>
+              </div>
+            </details>
+
+            <details data-category="Pembayaran" class="faq-item hidden group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm shrink-0">Pembayaran</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apakah tersedia skema cicilan biaya kuliah per semester?</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-headline-sm transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Mahasiswa dapat mengajukan cicilan 2 tahap (awal semester dan menjelang UTS) langsung melalui menu Keuangan di Portal Mahasiswa tanpa bunga tambahan.
+                </p>
+              </div>
+            </details>
+
+            <details data-category="Ujian" class="faq-item hidden group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-body text-label-sm shrink-0">Ujian</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bagaimana ketentuan ujian susulan jika terkendala jaringan?</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-headline-sm transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Ajukan permohonan ujian susulan maksimal 2x24 jam setelah jadwal ujian berakhir dengan melampirkan tangkapan layar kendala ke bagian Layanan Akademik.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <!-- Tampilan Saat Pencarian Tidak Menemukan Hasil -->
+          <div id="faq-empty" class="hidden bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-xl text-center flex-col items-center gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-light-tertiary-container text-light-on-tertiary-container">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">search_off</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs max-w-md mx-auto">
+              <h2 class="font-headline text-headline-sm text-light-primary">Pertanyaan tidak ditemukan</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Maaf, belum ada FAQ yang cocok dengan kata kunci atau kategori yang Anda cari. Coba gunakan kata kunci lain yang lebih umum.
+              </p>
+            </div>
+            <button id="reset-faq-search" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm min-h-11 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+              <span>Tampilkan Semua FAQ</span>
+            </button>
+          </div>
+
+          <!-- Paginasi -->
+          <nav id="faq-pagination" aria-label="Paginasi FAQ" class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+            <button id="prev-page" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-body text-label-lg hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+              <span>Sebelumnya</span>
+            </button>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" data-page="1" class="page-btn w-10 h-10 rounded bg-light-primary text-light-on-primary font-body text-label-lg tabular-nums">1</button>
+              <button type="button" data-page="2" class="page-btn w-10 h-10 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-lg tabular-nums hover:bg-light-surface-container-low">2</button>
+            </div>
+            <button id="next-page" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-body text-label-lg hover:bg-light-surface-container-low">
+              <span>Berikutnya</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+            </button>
+          </nav>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-primary text-light-on-primary pt-section-sm pb-gutter-xl border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-12 gap-gutter-xl">
+          <div class="col-span-4 flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-accent text-on-accent">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+              </span>
+              <span class="font-headline text-title-lg text-light-on-primary">Universitas Nusantara Jarak Jauh</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-primary-container max-w-prose">
+              Universitas jarak jauh modern yang membuka akses pendidikan tinggi bermutu ke seluruh pelosok Indonesia.
+            </p>
+          </div>
+          <div class="col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-accent">Tautan Akademik</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary-container">
+              <li><a href="#" class="hover:text-light-on-primary">Kalender Akademik</a></li>
+              <li><a href="#" class="hover:text-light-on-primary">Program Studi</a></li>
+              <li><a href="#" class="hover:text-light-on-primary">Pendaftaran Mahasiswa</a></li>
+              <li><a href="#" class="hover:text-light-on-primary">Berita &amp; Pengumuman</a></li>
+            </ul>
+          </div>
+          <div class="col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-accent">Bantuan</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary-container">
+              <li><a href="#" class="hover:text-light-on-primary">Pusat Bantuan FAQ</a></li>
+              <li><a href="#" class="hover:text-light-on-primary">Panduan LMS</a></li>
+              <li><a href="#" class="hover:text-light-on-primary">Portal Admin</a></li>
+            </ul>
+          </div>
+          <div class="col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-accent">Kontak Resmi</h3>
+            <p class="font-body text-body-sm text-light-on-primary-container">Jl. Pendidikan Digital No. 88, Jakarta Selatan</p>
+            <p class="font-body text-body-sm text-light-on-primary-container">halo@unjj.ac.id</p>
+            <p class="font-body text-body-sm text-light-on-primary-container tabular-nums">(021) 5000-2026</p>
+          </div>
+        </div>
+        <div class="pt-gutter-lg border-t border-light-primary-container flex items-center justify-between font-body text-body-sm text-light-on-primary-container">
+          <span>© 2026 Universitas Nusantara Jarak Jauh. Seluruh hak cipta dilindungi.</span>
+          <span>Terakreditasi Unggul • Pendidikan Jarak Jauh</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    const searchInput = document.getElementById('faq-search');
+    const catBtns = document.querySelectorAll('.cat-btn');
+    const pageBtns = document.querySelectorAll('.page-btn');
+    const items = Array.from(document.querySelectorAll('.faq-item'));
+    const countEl = document.getElementById('faq-count');
+    const emptyEl = document.getElementById('faq-empty');
+    const pagEl = document.getElementById('faq-pagination');
+    const resetBtn = document.getElementById('reset-faq-search');
+    let activeCat = 'Semua';
+    let currentPage = 1;
+    const perPage = 5;
+
+    function renderFaq() {
+      const q = (searchInput.value || '').toLowerCase();
+      const matched = items.filter(item => {
+        const catOk = activeCat === 'Semua' || item.dataset.category === activeCat;
+        const textOk = item.textContent.toLowerCase().includes(q);
+        return catOk && textOk;
+      });
+      const start = (currentPage - 1) * perPage;
+      const end = start + perPage;
+      items.forEach(item => item.classList.add('hidden'));
+      matched.slice(start, end).forEach(item => item.classList.remove('hidden'));
+      const shown = Math.max(0, Math.min(matched.length - start, perPage));
+      countEl.textContent = `Menampilkan ${shown} dari ${matched.length} pertanyaan`;
+      emptyEl.classList.toggle('hidden', matched.length > 0);
+      emptyEl.classList.toggle('flex', matched.length === 0);
+      pagEl.classList.toggle('hidden', matched.length === 0);
+    }
+
+    catBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.cat;
+        currentPage = 1;
+        catBtns.forEach(b => {
+          b.className = b === btn
+            ? 'cat-btn px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change'
+            : 'cat-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-tertiary-container font-body text-label-lg transition-colors duration-state-change';
+        });
+        renderFaq();
+      });
+    });
+
+    pageBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentPage = Number(btn.dataset.page);
+        pageBtns.forEach(b => {
+          b.className = b === btn
+            ? 'page-btn w-10 h-10 rounded bg-light-primary text-light-on-primary font-body text-label-lg tabular-nums'
+            : 'page-btn w-10 h-10 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-lg tabular-nums hover:bg-light-surface-container-low';
+        });
+        renderFaq();
+      });
+    });
+
+    searchInput.addEventListener('input', () => {
+      currentPage = 1;
+      renderFaq();
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        activeCat = 'Semua';
+        currentPage = 1;
+        catBtns[0].click();
+      });
+    }
+  </script>
+
+
+</body></html>
