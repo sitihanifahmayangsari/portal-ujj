@@ -4,6 +4,165 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display: 'Wix Madefor Display', ui-sans-serif, system-ui, sans-serif;
+    --font-headline: 'Wix Madefor Display', ui-sans-serif, system-ui, sans-serif;
+    --font-title: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-label: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Source Code Pro', ui-monospace, monospace;
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-accent: #F5B700;
+    --color-on-accent: #001C40;
+    --color-success: #146C2E;
+    --color-on-success: #FFFFFF;
+    --color-success-container: #D3F2DC;
+    --color-on-success-container: #0B461B;
+    --color-warning: #795900;
+    --color-on-warning: #FFFFFF;
+    --color-warning-container: #FFEFD5;
+    --color-on-warning-container: #402D00;
+
+    --color-light-primary: #001C40;
+    --color-light-on-primary: #FFFFFF;
+    --color-light-primary-container: #13315C;
+    --color-light-on-primary-container: #D7E3FF;
+    --color-light-secondary: #795900;
+    --color-light-on-secondary: #FFFFFF;
+    --color-light-secondary-container: #FEBF14;
+    --color-light-on-secondary-container: #261A00;
+    --color-light-tertiary: #2C4773;
+    --color-light-on-tertiary: #FFFFFF;
+    --color-light-tertiary-container: #D7E3FF;
+    --color-light-on-tertiary-container: #001B3E;
+    --color-light-error: #BA1A1A;
+    --color-light-on-error: #FFFFFF;
+    --color-light-error-container: #FFDAD6;
+    --color-light-on-error-container: #93000A;
+    --color-light-background: #FAF9FD;
+    --color-light-on-background: #1A1B1F;
+    --color-light-surface: #FAF9FD;
+    --color-light-surface-dim: #DAD9DE;
+    --color-light-surface-bright: #FFFFFF;
+    --color-light-surface-container-lowest: #FFFFFF;
+    --color-light-surface-container-low: #F4F3F7;
+    --color-light-surface-container: #EEEDF1;
+    --color-light-surface-container-high: #E9E7EC;
+    --color-light-surface-container-highest: #E3E2E6;
+    --color-light-on-surface: #1A1B1F;
+    --color-light-surface-variant: #E0E2EC;
+    --color-light-on-surface-variant: #44474F;
+    --color-light-outline: #747780;
+    --color-light-outline-variant: #C4C6D0;
+
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section-sm: 40px;
+    --spacing-section-lg: 64px;
+    --spacing-page-margin: 24px;
+
+    --text-display-lg: 48px;
+    --text-display-lg--line-height: 56px;
+    --text-display-lg--letter-spacing: -0.5px;
+    --text-display-lg--font-weight: 700;
+    --text-display-lg-mobile: 32px;
+    --text-display-lg-mobile--line-height: 38px;
+    --text-display-lg-mobile--letter-spacing: -0.25px;
+    --text-display-lg-mobile--font-weight: 700;
+    --text-headline-lg: 36px;
+    --text-headline-lg--line-height: 44px;
+    --text-headline-lg--letter-spacing: -0.25px;
+    --text-headline-lg--font-weight: 700;
+    --text-headline-lg-mobile: 26px;
+    --text-headline-lg-mobile--line-height: 32px;
+    --text-headline-lg-mobile--letter-spacing: -0.2px;
+    --text-headline-lg-mobile--font-weight: 700;
+    --text-headline-md: 28px;
+    --text-headline-md--line-height: 36px;
+    --text-headline-md--letter-spacing: -0.15px;
+    --text-headline-md--font-weight: 600;
+    --text-headline-sm: 22px;
+    --text-headline-sm--line-height: 28px;
+    --text-headline-sm--font-weight: 600;
+    --text-title-lg: 18px;
+    --text-title-lg--line-height: 26px;
+    --text-title-lg--font-weight: 600;
+    --text-title-md: 16px;
+    --text-title-md--line-height: 24px;
+    --text-title-md--font-weight: 600;
+    --text-body-lg: 17px;
+    --text-body-lg--line-height: 28px;
+    --text-body-md: 15px;
+    --text-body-md--line-height: 24px;
+    --text-body-sm: 13px;
+    --text-body-sm--line-height: 20px;
+    --text-body-sm--letter-spacing: 0.1px;
+    --text-label-lg: 14px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--letter-spacing: 0.1px;
+    --text-label-lg--font-weight: 600;
+    --text-label-md: 12px;
+    --text-label-md--line-height: 16px;
+    --text-label-md--letter-spacing: 0.2px;
+    --text-label-md--font-weight: 600;
+    --text-label-sm: 12px;
+    --text-label-sm--line-height: 14px;
+    --text-label-sm--letter-spacing: 0.3px;
+    --text-label-sm--font-weight: 600;
+    --text-mono-sm: 13px;
+    --text-mono-sm--line-height: 18px;
+    --text-mono-sm--font-weight: 500;
+
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+
+}
+
+@utility rounded {
+    border-radius: 8px;
+}
+
+@utility duration-state-change {
+    transition-duration: 150ms;
+}
+
+@utility duration-surface-enter {
+    transition-duration: 220ms;
+}
+
+@utility duration-surface-exit {
+    transition-duration: 150ms;
+}
+
+@utility ease-state-change {
+    transition-timing-function: ease-out;
+}
+
+@utility ease-surface-enter {
+    transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@utility ease-surface-exit {
+    transition-timing-function: cubic-bezier(0.3, 0, 1, 1);
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+.material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
 }
