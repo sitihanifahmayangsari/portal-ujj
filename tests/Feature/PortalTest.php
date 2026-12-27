@@ -29,7 +29,7 @@ class PortalTest extends TestCase
 
         config()->set('portal.seeder_passwords.admin', $this->adminPassword);
         config()->set('portal.seeder_passwords.editor', $this->editorPassword);
-        config()->set('portal.upload_disk', 'public');
+        config()->set('portal.media_disk', 'public');
 
         $this->seed();
         RateLimiter::clear('admin-login:127.0.0.1|admin@unjj.test');
@@ -181,6 +181,20 @@ class PortalTest extends TestCase
         $this->get('/bantuan?q=VIRTUAL+ACCOUNT')
             ->assertOk()
             ->assertSee('Bagaimana cara mendapatkan nomor Virtual Account baru?');
+    }
+
+    public function test_disk_media_dipilih_lewat_menvariabel_dan_konfigurasi_s3_lengkap(): void
+    {
+        $this->assertSame('public', \App\Support\Media::disk());
+
+        config()->set('portal.media_disk', 's3');
+        $this->assertSame('s3', \App\Support\Media::disk());
+
+        $s3 = config('filesystems.disks.s3');
+        foreach (['driver', 'key', 'secret', 'region', 'bucket', 'url', 'endpoint', 'use_path_style_endpoint'] as $key) {
+            $this->assertArrayHasKey($key, $s3);
+        }
+        $this->assertSame('s3', $s3['driver']);
     }
 
     public function test_admin_dapat_mengunggah_gambar_berita_ke_disk_yang_diatur(): void

@@ -2,7 +2,7 @@
 
 return [
 
-    'upload_disk' => env('PORTAL_UPLOAD_DISK', 'public'),
+    'media_disk' => env('MEDIA_DISK', 'public'),
 
     'seeder_passwords' => [
         'admin' => env('SEED_ADMIN_PASSWORD'),

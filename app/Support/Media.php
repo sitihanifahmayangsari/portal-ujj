@@ -9,7 +9,7 @@ class Media
 {
     public static function disk(): string
     {
-        return (string) config('portal.upload_disk', 'public');
+        return (string) config('portal.media_disk', 'public');
     }
 
     public static function store(UploadedFile $file, string $folder = 'uploads'): string
