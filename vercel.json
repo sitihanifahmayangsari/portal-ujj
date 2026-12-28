@@ -1,4 +1,5 @@
 {
+    "fluid": false,
     "$schema": "https://openapi.vercel.sh/vercel.json",
     "framework": null,
     "buildCommand": "npm run build",
@@ -10,11 +11,25 @@
         }
     },
     "routes": [
-        { "src": "/", "dest": "/api/index.php" },
-        { "src": "/index\\.php", "dest": "/api/index.php" },
-        { "src": "/\\.htaccess", "dest": "/api/index.php" },
-        { "handle": "filesystem" },
-        { "src": "/(.*)", "dest": "/api/index.php" }
+        {
+            "src": "/",
+            "dest": "/api/index.php"
+        },
+        {
+            "src": "/index\\.php",
+            "dest": "/api/index.php"
+        },
+        {
+            "src": "/\\.htaccess",
+            "dest": "/api/index.php"
+        },
+        {
+            "handle": "filesystem"
+        },
+        {
+            "src": "/(.*)",
+            "dest": "/api/index.php"
+        }
     ],
     "env": {
         "APP_ENV": "production",
