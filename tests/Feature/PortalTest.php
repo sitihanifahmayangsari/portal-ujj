@@ -43,6 +43,17 @@ class PortalTest extends TestCase
             ->assertSee('Berita Terbaru');
     }
 
+    public function test_proxy_dipercaya_sehingga_url_aset_memakai_https(): void
+    {
+        $this->get('/', [
+            'X-Forwarded-Proto' => 'https',
+            'X-Forwarded-Host' => 'portal-ujj.vercel.app',
+        ])
+            ->assertOk()
+            ->assertSee('https://portal-ujj.vercel.app/build/', false)
+            ->assertDontSee('http://portal-ujj.vercel.app/build/', false);
+    }
+
     public function test_tamu_yang_membuka_admin_diarahkan_ke_login(): void
     {
         $this->get('/admin')->assertRedirect(route('admin.login'));
